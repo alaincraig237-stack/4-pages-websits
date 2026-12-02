@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Commander - Ndolé</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<button id="darkBtn" onclick="toggleDark()">🌙 Dark Mode</button>
+<header><h1>Commander</h1><p>On te livre à Buea !</p></header>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="contact.html">Commander</a></nav>
+<main>
+<h2>📦 Formulaire de Commande</h2>
+<form id="contactForm" onsubmit="envoyerCommande(event)">
+<label>Ton Nom :</label><input type="text" id="name" placeholder="Ton nom" required>
+<label>Ton Téléphone :</label><input type="tel" placeholder="Ex: 670 00 00 00" required>
+<label>Ton Quartier :</label><input type="text" placeholder="Ex: Molyko, Buea" required>
+<label>Ta Commande :</label><textarea rows="4" placeholder="Ex: 2 Ndolé Viande + 1 Jus..." required></textarea>
+<button type="submit">Envoyer ma Commande</button>
+</form>
+<p id="merci" style="color:green; font-weight:bold;"></p>
+<p>📍 Buea, Molyko | ☎️ WhatsApp : 670 00 00 00</p>
+</main>
+<footer><p>&copy; 2026 Ndolé de Buea | Fait avec ❤️ à Buea</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

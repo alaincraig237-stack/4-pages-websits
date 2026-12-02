@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Ndolé Restaurant - Douala</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #fff8f0; color: #333; }
+        header { background: #1a7a2e; color: white; text-align: center; padding: 30px; }
+        nav { background: #145a22; text-align: center; padding: 10px; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        main { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 10px; }
+        img { width: 100%; max-width: 350px; height: 220px; object-fit: cover; border-radius: 10px; margin: 10px; }
+        .images { text-align: center; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background: #1a7a2e; color: white; }
+        input, textarea, select { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 5px; }
+        button { background: #e67e22; color: white; padding: 12px 20px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
+        footer { background: #1a7a2e; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER: Homepage Heading -->
+    <header>
+        <h1>Welcome to My Ndolé Restaurant</h1>
+        <p>The Best Ndolé in <strong>Douala, Cameroon</strong></p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#ingredients">Ingredients</a>
+        <a href="#prices">Prices</a>
+        <a href="#order">Order</a>
+        <a href="contact.html">Contact Page</a>
+    </nav>
+
+    <main>
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>About Our Ndolé</h2>
+            <p>I love Ndolé because it is <b>the king of Cameroonian food</b>. It is <i>rich, tasty, and full of love</i> from our mothers.</p>
+            <p>Our Ndolé is made with fresh leaves, <strong>groundnuts</strong>, meat, and smoked fish. We serve it hot with plantain or rice.</p>
+
+            <!-- IMAGES SECTION -->
+            <div class="images">
+                <img src="c:\Users\PC\Desktop\seo-lab\picture.jpg.jpeg alt="A plate of Ndolé">
+                <img src="https://share.google/EeaJq7Kd96tHlpW4s alt="Boiled Plantain">
+            </div>
+            <p><em>Left: Ndolé - Right: Plantain, the perfect combination!</em></p>
+        </section>
+
+        <!-- INGREDIENTS: Unordered List -->
+        <section id="ingredients">
+            <h2>Ingredients</h2>
+            <ul>
+                <li>Ndolé leaves (500g)</li>
+                <li>Groundnuts / Arachides (500g)</li>
+                <li>Beef Meat (500g)</li>
+                <li>Smoked Fish (200g)</li>
+                <li>Fresh Shrimps (200g)</li>
+                <li>Onions, Garlic, Pepper</li>
+                <li>Palm Oil / Vegetable Oil</li>
+                <li>Salt and Maggi Cube</li>
+            </ul>
+
+            <h3>How to Cook Ndolé (Ordered List)</h3>
+            <ol>
+                <li>Wash the Ndolé leaves 3 times to remove bitterness and press them.</li>
+                <li>Boil the meat with salt and onion for 30 minutes.</li>
+                <li>Grind the groundnuts with onion, garlic and pepper to make a paste.</li>
+                <li>Cook the groundnut paste for 20 minutes on low fire.</li>
+                <li>Add the Ndolé, meat, smoked fish and shrimps. Cook 15 more minutes.</li>
+                <li>Serve hot with plantain or rice. Enjoy!</li>
+            </ol>
+        </section>
+
+        <!-- PRICE TABLE -->
+        <section id="prices">
+            <h2>Our Prices</h2>
+            <table>
+                <tr>
+                    <th>Dish</th>
+                    <th>Price</th>
+                    <th>Size</th>
+                </tr>
+                <tr>
+                    <td>Ndolé + Plantain</td>
+                    <td>2500 FCFA</td>
+                    <td>Large</td>
+                </tr>
+                <tr>
+                    <td>Ndolé + Rice</td>
+                    <td>2000 FCFA</td>
+                    <td>Medium</td>
+                </tr>
+                <tr>
+                    <td>Ndolé + Miondo (Bobolo)</td>
+                    <td>2500 FCFA</td>
+                    <td>Large</td>
+                </tr>
+                <tr>
+                    <td>Ndolé Only (Take Away)</td>
+                    <td>3000 FCFA</td>
+                    <td>Family Pot</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- LINK SECTION -->
+        <section>
+            <h2>Learn More</h2>
+            <p>Want to see how to cook it in video?
+                <a href="https://www.youtube.com/results?search_query=ndole+recipe+cameroon" target="_blank">Watch Ndolé Recipe on YouTube</a>
+            </p>
+        </section>
+
+        <!-- ORDER FORM -->
+        <section id="order">
+            <h2>Order Your Ndolé Now</h2>
+            <form>
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="phone">Your Phone:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Ex: 659305956" required>
+
+                <label for="plates">How many plates?</label>
+                <input type="number" id="plates" name="plates" min="1" max="20" value="1">
+
+                <label for="choice">Choose Your Dish:</label>
+                <select id="choice" name="choice">
+                    <option>Ndolé + Plantain</option>
+                    <option>Ndolé + Rice</option>
+                    <option>Ndolé + Miondo</option>
+                </select>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="4" placeholder="Ex: No pepper please, delivery to Deïdo..."></textarea>
+
+                <button type="submit">Send Order</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Made by Alain craig in Douala, Cameroon</p>
+        <p>Thank you for visiting my Ndolé Restaurant!</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Menu - Ndolé</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<button id="darkBtn" onclick="toggleDark()">🌙 Dark Mode</button>
+<header><h1>Notre Menu</h1><p>Choisis ton Ndolé préféré</p></header>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="contact.html">Commander</a></nav>
+<main>
+<div class="card"><h3>🍲 Ndolé Classique - 3,500 FCFA</h3><p>Ndolé + arachide + plantain.</p></div>
+<div class="card"><h3>🥩 Ndolé Viande - 4,500 FCFA</h3><p>Avec boeuf et peau de boeuf.</p></div>
+<div class="card"><h3>🐟 Ndolé Poisson - 5,000 FCFA</h3><p>Avec poisson fumé.</p></div>
+<div class="card"><h3>🍤 Ndolé Crevettes - 6,000 FCFA</h3><p>Le premium, avec grosses crevettes.</p></div>
+
+<h2>💰 Calcule ta Commande</h2>
+<label>Choisis ton plat :</label>
+<select id="plat">
+<option value="ndole">Ndolé Classique</option>
+<option value="ndole-viande">Ndolé Viande</option>
+<option value="ndole-poisson">Ndolé Poisson</option>
+<option value="ndole-crevettes">Ndolé Crevettes</option>
+</select>
+<label>Combien de plats ?</label>
+<input type="number" id="qty" value="1" min="1">
+<button onclick="calculerCommande()">Calculer le Prix</button>
+<p id="resultat"></p>
+<p><a class="btn" href="contact.html">Commander Maintenant →</a></p>
+</main>
+<footer><p>&copy; 2026 Ndolé de Buea</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
